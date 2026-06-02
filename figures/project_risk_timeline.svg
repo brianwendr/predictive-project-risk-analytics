@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560">
+<style>
+  .bg{fill:#f7faf9} .panel{fill:#fff;stroke:#d8e1e0} .title{font:700 26px Arial;fill:#203334}
+  .label{font:600 15px Arial;fill:#31494b} .small{font:500 13px Arial;fill:#657578}
+  .axis{stroke:#b8c6c7;stroke-width:1} .grid{stroke:#e5ebeb;stroke-width:1}
+</style>
+<rect class="bg" width="100%" height="100%" rx="18"/>
+<text class="title" x="44" y="54">Project Risk Timeline: P0154</text>
+<line class="axis" x1="80" y1="450" x2="880" y2="450"/><line class="axis" x1="80" y1="120" x2="80" y2="450"/><line x1="80" y1="252" x2="880" y2="252" stroke="#a65b4b" stroke-dasharray="6 6"/><polyline points="122.1,294.9 164.2,255.0 206.3,306.0 248.4,345.1 290.5,255.8 332.6,212.4 374.7,201.7 416.8,225.8 458.9,178.5 501.1,175.0 543.2,184.1 585.3,209.1 627.4,140.7 669.5,150.8 711.6,149.3 753.7,151.2 795.8,135.9 837.9,147.0 880.0,133.3" fill="none" stroke="#2f6f73" stroke-width="4"/><polyline points="122.1,446.0 164.2,450.0 206.3,450.0 248.4,450.0 290.5,444.1 332.6,440.1 374.7,450.0 416.8,448.0 458.9,421.9 501.1,357.0 543.2,413.7 585.3,415.8 627.4,291.3 669.5,356.9 711.6,320.8 753.7,273.1 795.8,213.1 837.9,269.2 880.0,306.4" fill="none" stroke="#b07c35" stroke-width="4"/><text class="label" x="110" y="100">Delay probability</text><text class="label" x="310" y="100">Escalation probability</text>
+</svg>

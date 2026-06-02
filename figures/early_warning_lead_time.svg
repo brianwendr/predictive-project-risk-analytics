@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560">
+<style>
+  .bg{fill:#f7faf9} .panel{fill:#fff;stroke:#d8e1e0} .title{font:700 26px Arial;fill:#203334}
+  .label{font:600 15px Arial;fill:#31494b} .small{font:500 13px Arial;fill:#657578}
+  .axis{stroke:#b8c6c7;stroke-width:1} .grid{stroke:#e5ebeb;stroke-width:1}
+</style>
+<rect class="bg" width="100%" height="100%" rx="18"/>
+<text class="title" x="44" y="54">Early-Warning Lead Time Distribution</text>
+<line class="axis" x1="80" y1="460" x2="860" y2="460"/><rect x="100" y="150.0" width="54" height="310.0" rx="4" fill="#4c6388"/><text class="small" x="121" y="488">0</text><text class="small" x="121" y="135.0">6</text><rect x="182" y="460.0" width="54" height="0.0" rx="4" fill="#4c6388"/><text class="small" x="203" y="488">1</text><text class="small" x="203" y="445.0">0</text><rect x="264" y="408.3" width="54" height="51.7" rx="4" fill="#4c6388"/><text class="small" x="285" y="488">2</text><text class="small" x="285" y="393.3">1</text><rect x="346" y="460.0" width="54" height="0.0" rx="4" fill="#4c6388"/><text class="small" x="367" y="488">3</text><text class="small" x="367" y="445.0">0</text><rect x="428" y="460.0" width="54" height="0.0" rx="4" fill="#4c6388"/><text class="small" x="449" y="488">4</text><text class="small" x="449" y="445.0">0</text><rect x="510" y="408.3" width="54" height="51.7" rx="4" fill="#4c6388"/><text class="small" x="531" y="488">5</text><text class="small" x="531" y="393.3">1</text><rect x="592" y="460.0" width="54" height="0.0" rx="4" fill="#4c6388"/><text class="small" x="613" y="488">6</text><text class="small" x="613" y="445.0">0</text><rect x="674" y="460.0" width="54" height="0.0" rx="4" fill="#4c6388"/><text class="small" x="695" y="488">7</text><text class="small" x="695" y="445.0">0</text><rect x="756" y="253.3" width="54" height="206.7" rx="4" fill="#4c6388"/><text class="small" x="777" y="488">8</text><text class="small" x="777" y="238.3">4</text><text class="label" x="350" y="526">Weeks before first observed delay signal</text>
+</svg>

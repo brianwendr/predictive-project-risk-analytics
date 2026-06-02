@@ -1,0 +1,32 @@
+{
+  "delay_random_forest": {
+    "precision": 0.578,
+    "recall": 0.787,
+    "f1": 0.667,
+    "pr_auc": 0.723,
+    "roc_auc": 0.968
+  },
+  "delay_logistic_regression": {
+    "precision": 0.39,
+    "recall": 0.975,
+    "f1": 0.557,
+    "pr_auc": 0.817,
+    "roc_auc": 0.978
+  },
+  "escalation_random_forest": {
+    "precision": 1.0,
+    "recall": 0.273,
+    "f1": 0.429,
+    "pr_auc": 0.724,
+    "roc_auc": 0.994
+  },
+  "delay_days_regression": {
+    "mae_days": 2.74,
+    "rmse_days": 3.4
+  },
+  "business_value": {
+    "average_early_warning_lead_weeks": 4.17,
+    "share_detected_at_least_two_weeks_early": 0.5,
+    "evaluated_test_projects": 36
+  }
+}
